@@ -1,0 +1,15 @@
+{
+  "demo": true,
+  "companies": [
+    {
+      "crNumber": "1010123456",
+      "companyName": "AL NOOR TRADING COMPANY",
+      "registrationDate": "01 Jan 2025",
+      "expiryDate": "01 Jan 2027",
+      "status": "Active",
+      "businessActivity": "General Trading",
+      "city": "Riyadh",
+      "country": "Saudi Arabia"
+    }
+  ]
+}
